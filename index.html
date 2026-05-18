@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samal Volleyball Club — Контент Жоспар 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a0e1a;
+    --blue: #1a2ff7;
+    --cyan: #00e5ff;
+    --orange: #ff5c00;
+    --white: #f4f4f0;
+    --gray: #1e2333;
+    --light-gray: #2c3148;
+    --text-muted: #8892aa;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0d1535 50%, #0a0e1a 100%);
+    border-bottom: 3px solid var(--orange);
+    padding: 60px 40px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: 'VOLLEYBALL';
+    position: absolute;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 200px;
+    color: rgba(255,255,255,0.03);
+    right: -20px;
+    top: -30px;
+    letter-spacing: 10px;
+    pointer-events: none;
+  }
+  .header-tag {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 2px;
+    margin-bottom: 16px;
+  }
+  header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    letter-spacing: 3px;
+    line-height: 1;
+    color: var(--white);
+  }
+  header h1 span { color: var(--cyan); }
+  header p.subtitle {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-top: 12px;
+    font-weight: 500;
+    max-width: 600px;
+  }
+  .goals-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  .goal-chip {
+    border: 1px solid var(--light-gray);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .goal-chip .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+  }
+  .goal-chip.g1 .dot { background: var(--cyan); }
+  .goal-chip.g2 .dot { background: var(--orange); }
+  .goal-chip.g3 .dot { background: #a78bfa; }
+  .goal-chip.g4 .dot { background: #34d399; }
+
+  /* MAIN LAYOUT */
+  main { padding: 40px; max-width: 1200px; margin: 0 auto; }
+
+  /* SECTION TITLE */
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    letter-spacing: 2px;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+  .section-title span { color: var(--orange); }
+  .section-desc {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 28px;
+    font-weight: 500;
+  }
+
+  /* PILLAR CARDS */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+  .pillar-card {
+    background: var(--gray);
+    border-radius: 12px;
+    padding: 24px;
+    border-top: 4px solid transparent;
+    position: relative;
+    overflow: hidden;
+  }
+  .pillar-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.02) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .pillar-card.c1 { border-color: var(--cyan); }
+  .pillar-card.c2 { border-color: var(--orange); }
+  .pillar-card.c3 { border-color: #a78bfa; }
+  .pillar-card.c4 { border-color: #34d399; }
+  .pillar-card.c5 { border-color: #fbbf24; }
+  .pillar-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .pillar-card h3 {
+    font-weight: 800;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .pillar-card p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* MONTH CARDS */
+  .months-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 60px;
+  }
+  .month-card {
+    background: var(--gray);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .month-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 28px;
+    border-bottom: 1px solid var(--light-gray);
+    position: relative;
+  }
+  .month-header::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 5px;
+  }
+  .m6 .month-header::before { background: var(--cyan); }
+  .m7 .month-header::before { background: var(--orange); }
+  .m8 .month-header::before { background: #a78bfa; }
+  .m9 .month-header::before { background: #34d399; }
+  .m10 .month-header::before { background: #fbbf24; }
+  .m11 .month-header::before { background: #f472b6; }
+  .m12 .month-header::before { background: var(--cyan); }
+
+  .month-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: rgba(255,255,255,0.12);
+    line-height: 1;
+    min-width: 60px;
+  }
+  .month-info h2 {
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 3px;
+  }
+  .month-info p {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .month-theme-badge {
+    margin-left: auto;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.07);
+    white-space: nowrap;
+  }
+
+  .month-body { padding: 24px 28px; }
+
+  .week-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .week-block {
+    background: var(--light-gray);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .week-label {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+  }
+  .post-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: flex-start;
+  }
+  .post-platform {
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .post-item-text {
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--white);
+  }
+  .post-item-text strong {
+    display: block;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+  .post-item-text span {
+    color: var(--text-muted);
+    font-size: 11px;
+  }
+  .format-badges {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .fbadge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.08);
+    color: var(--text-muted);
+  }
+  .fbadge.reel { background: rgba(0,229,255,0.12); color: var(--cyan); }
+  .fbadge.tiktok { background: rgba(255,92,0,0.12); color: var(--orange); }
+  .fbadge.story { background: rgba(167,139,250,0.12); color: #a78bfa; }
+  .fbadge.post { background: rgba(52,211,153,0.12); color: #34d399; }
+
+  /* SERIES SECTION */
+  .series-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 60px;
+  }
+  .series-card {
+    background: var(--gray);
+    border-radius: 14px;
+    padding: 24px;
+    border: 1px solid var(--light-gray);
+  }
+  .series-card h3 {
+    font-weight: 800;
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .series-num {
+    background: var(--orange);
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .series-card p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  .series-episodes {
+    font-size: 11px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--light-gray);
+    padding-top: 12px;
+  }
+  .series-episodes li {
+    list-style: none;
+    padding: 4px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.04);
+    display: flex;
+    gap: 8px;
+  }
+  .series-episodes li::before {
+    content: '›';
+    color: var(--cyan);
+    font-weight: 700;
+  }
+
+  /* HASHTAG */
+  .hashtag-section {
+    background: var(--gray);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 60px;
+  }
+  .hashtag-section h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: var(--cyan);
+  }
+  .hashtag-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .hashtag-group h4 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .hashtag-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hashtag-list span {
+    font-size: 12px;
+    color: var(--cyan);
+    font-weight: 600;
+  }
+
+  /* SCHEDULE */
+  .schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 60px;
+    font-size: 13px;
+  }
+  .schedule-table th {
+    background: var(--gray);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    font-weight: 700;
+    border-bottom: 2px solid var(--orange);
+  }
+  .schedule-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--light-gray);
+    color: var(--white);
+    vertical-align: top;
+  }
+  .schedule-table tr:hover td { background: rgba(255,255,255,0.02); }
+  .day-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--orange);
+    color: white;
+  }
+
+  /* TIPS */
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+  .tip-card {
+    background: var(--gray);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .tip-icon { font-size: 24px; margin-bottom: 10px; display: block; }
+  .tip-card h4 { font-weight: 800; font-size: 13px; margin-bottom: 8px; }
+  .tip-card p { font-size: 12px; color: var(--text-muted); line-height: 1.7; }
+
+  /* FOOTER */
+  footer {
+    background: var(--gray);
+    border-top: 1px solid var(--light-gray);
+    padding: 30px 40px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+  footer strong { color: var(--cyan); }
+
+  /* DIVIDER */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--light-gray);
+    margin: 50px 0;
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 40px 20px 30px; }
+    header h1 { font-size: 48px; }
+    main { padding: 24px 16px; }
+    .month-header { flex-wrap: wrap; }
+    .month-theme-badge { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Контент Маркетинг Стратегиясы</div>
+  <h1>SAMAL<br><span>VOLLEYBALL</span><br>CLUB</h1>
+  <p class="subtitle">Instagram & TikTok үшін маусым соңына дейінгі толыққанды контент жоспар — маусым–желтоқсан 2025</p>
+  <div class="goals-row">
+    <div class="goal-chip g1"><span class="dot"></span> Танымалдықты арттыру</div>
+    <div class="goal-chip g2"><span class="dot"></span> Қаралымдарды көбейту</div>
+    <div class="goal-chip g3"><span class="dot"></span> Жазылушылар алу</div>
+    <div class="goal-chip g4"><span class="dot"></span> Жасөспірімдерді тарту</div>
+  </div>
+</header>
+
+<main>
+
+  <!-- PILLARS -->
+  <div class="section-title">КОНТЕНТ <span>БАҒАНДАРЫ</span></div>
+  <p class="section-desc">Барлық посттар осы 5 бағанның біріне жатуы керек. Бұл брендтің дауысын тұрақты ұстайды.</p>
+  <div class="pillars">
+    <div class="pillar-card c1">
+      <span class="pillar-icon">🏐</span>
+      <h3>Тренинг & Дағды</h3>
+      <p>Техника үйрететін клиптер, машықтану кеңестері, серіктікпен жаттығу — жасөспірімдерге арналған.</p>
+    </div>
+    <div class="pillar-card c2">
+      <span class="pillar-icon">🔥</span>
+      <h3>Мотивация & Тиіз</h3>
+      <p>Эмоциялық жеңістер, командалық сәттер, «біздің клубта» атмосфера беретін контент.</p>
+    </div>
+    <div class="pillar-card c3">
+      <span class="pillar-icon">👤</span>
+      <h3>Ойыншы Оқиғасы</h3>
+      <p>Клуб мүшелерінің жеке оқиғалары, жетістіктері, күнделікті өмірі — аудиториямен байланыс.</p>
+    </div>
+    <div class="pillar-card c4">
+      <span class="pillar-icon">📢</span>
+      <h3>Тіркелу & CTA</h5>
+      <p>Клубқа шақыру, ашық сабақ анонсы, сауалнама, тіркелу сілтемесі бар посттар.</p>
+    </div>
+    <div class="pillar-card c5">
+      <span class="pillar-icon">🎭</span>
+      <h3>Тренд & Ойын-сауық</h3>
+      <p>TikTok/Reels трендтеріне волейбол бұрышынан қосылу — вирусты потенциал жоғары.</p>
+    </div>
+  </div>
+
+  <!-- MONTHLY PLAN -->
+  <div class="section-title">АЙЛЫҚ <span>ЖОСПАР</span></div>
+  <p class="section-desc">Маусым–Желтоқсан 2025 | Аптасына 4–5 пост (TikTok + Instagram Reels + Story)</p>
+
+  <div class="months-grid">
+
+    <!-- ИЮНЬ -->
+    <div class="month-card m6">
+      <div class="month-header">
+        <div class="month-num">06</div>
+        <div class="month-info">
+          <h2>МАУСЫМ — Таныстыру</h2>
+          <p>Жаз маусымын ашу • Жаңа аудитория тарту</p>
+        </div>
+        <span class="month-theme-badge">🌱 «Сенің жазың басталды»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Клубқа «Behind the Scenes» турі</strong>
+                <span>Залдың ішін, тренажерлерді, командаңды таныстыр. «Бұл — Samal!»</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+            <div class="post-item">
+              <span class="post-platform">📸</span>
+              <div class="post-item-text">
+                <strong>«Команда таныстырылымы» карусель</strong>
+                <span>Әр ойыншыны бір слайдта: аты, позициясы, сүйікті дағдысы</span>
+                <div class="format-badges"><span class="fbadge post">Пост</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«30 күнде серв үйрен» челлендж анонсы</strong>
+                <span>Жасөспірімдерді тікелей шақыр — «Бізбен бірге үйрен!»</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+            <div class="post-item">
+              <span class="post-platform">📱</span>
+              <div class="post-item-text">
+                <strong>Story сауалнамасы</strong>
+                <span>«Волейбол ойнап көргің келе ме?» — дұрыс/жоқ, содан кейін «онда бізге кел!»</span>
+                <div class="format-badges"><span class="fbadge story">Story</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Новичок vs Профи» формат</strong>
+                <span>Жаңадан бастаушы мен тәжірибелі ойыншы бір дағдыны орындайды — күлкілі & мотивациялы</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Жазғы ашық тренировка» шақыру видео</strong>
+                <span>Анонс: «Маусым 28, сағат 18:00 — сен де кел!» + локация</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge story">Story</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ИЮЛЬ -->
+    <div class="month-card m7">
+      <div class="month-header">
+        <div class="month-num">07</div>
+        <div class="month-info">
+          <h2>ШІЛДЕ — Жылу & Энергия</h2>
+          <p>Жаздың шыңы • Эмоциялық контент • Тренд</p>
+        </div>
+        <span class="month-theme-badge">☀️ «Жаздың ең жарқын командасы»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Бір күн біздің өмірде» влог</strong>
+                <span>Таңертеңнен кешке дейін: дайындық, тренировка, командалық демалыс</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«3 жалпы қателік» серия — #1</strong>
+                <span>«Серв ата жаттысың ба? Мынаны жасама!» — полезная информация</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Тренд музыкаға волейбол клипі</strong>
+                <span>Аптаның трендімен синхронизацияланған highlight клип</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Ойыншы-мен-Сенімен» сұхбат</strong>
+                <span>«Неге волейбол?» — клуб мүшесінің шынайы оқиғасы</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge story">Story</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- АВГУСТ -->
+    <div class="month-card m8">
+      <div class="month-header">
+        <div class="month-num">08</div>
+        <div class="month-info">
+          <h2>ТАМЫЗ — Мектеп алды</h2>
+          <p>Жасөспірімдерге арналған шақыру • Тіркелу науқаны</p>
+        </div>
+        <span class="month-theme-badge">🎒 «Мектеп алды тіркелу»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Спорт + Мектеп = Superpower» видео</strong>
+                <span>Волейбол ойнайтын оқушының күнделікті өмірі — тәртіп, денсаулық, достар</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Тіркелу анонсы — жаңа маусым</strong>
+                <span>«Қыркүйекте жаңа топ ашылады — орын шектеулі!» CTA-мен</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge story">Story</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Ата-аналарға хабарлама» видео</strong>
+                <span>Неге волейбол пайдалы? Денсаулық, командалық рух, тәртіп — ата-аналарды сендір</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge post">Пост</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Ашық есік күні» анонс & репортаж</strong>
+                <span>Шара өткізіп, live немесе story арқылы тікелей эфир</span>
+                <div class="format-badges"><span class="fbadge story">Story Live</span><span class="fbadge tiktok">TikTok Live</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- СЕНТЯБРЬ -->
+    <div class="month-card m9">
+      <div class="month-header">
+        <div class="month-num">09</div>
+        <div class="month-info">
+          <h2>ҚЫРКҮЙЕК — Жаңа маусым</h2>
+          <p>Жаңа топтар • Толқу • Күз мотивациясы</p>
+        </div>
+        <span class="month-theme-badge">🍂 «Жаңа маусым, жаңа сен»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Жаңа ойыншыларды қарсы алу» видео</strong>
+                <span>Алғашқы сабақтағы эмоция, таныстыру — шынайы & жылы</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Мақсат қою» серия — Маусымдық мақсаттар</strong>
+                <span>Ойыншылар өз мақсаттарын жариялайды — «Бұл маусым мен _____ үйренемін»</span>
+                <div class="format-badges"><span class="fbadge story">Story</span><span class="fbadge post">Пост</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«3 жалпы қателік» серия — #2 (қабылдау)</strong>
+                <span>Тренер камерада түсіндіреді — эксперт имиджін қалыптастыру</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Айлық трансформация — «1 ай өткен соң»</strong>
+                <span>Жаңадан келген ойыншының 1 айдағы прогресі — before/after</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ОКТЯБРЬ -->
+    <div class="month-card m10">
+      <div class="month-header">
+        <div class="month-num">10</div>
+        <div class="month-info">
+          <h2>ҚАЗАН — Жарыс & Серпіліс</h2>
+          <p>Турнир контенті • Жеңіс мотивациясы • Вирусты форматтар</p>
+        </div>
+        <span class="month-theme-badge">🏆 «Жеңіс жолы»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Турнир/жарыс дайындығы влоги</strong>
+                <span>Жарысқа дейінгі интенсивті тренировка — кернеу, эмоция</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Ең жақсы сәт» highlight клип</strong>
+                <span>Жарыстан немесе тренировкадан алынған эпикалық моменттер — аптасына бір рет</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Командаға сыйлық» тренд форматы</strong>
+                <span>«POV: Samal командасынасың» — жасөспірімдерге ауқымды идентификация</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Болмаса да болма» мотивация видео</strong>
+                <span>Жеңіліс пен тұру оқиғасы — өте эмоционалды, вирусты потенциал жоғары</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- НОЯБРЬ -->
+    <div class="month-card m11">
+      <div class="month-header">
+        <div class="month-num">11</div>
+        <div class="month-info">
+          <h2>ҚАРАША — Тереңдік & Байланыс</h2>
+          <p>Сезімтал контент • Аудитория байланысы • Алғыс</p>
+        </div>
+        <span class="month-theme-badge">🤝 «Команда = Отбасы»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Тренерге алғыс» видео</strong>
+                <span>Ойыншылар тренер туралы айтады — жылы, эмоционалды</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Жылдың ең қиын моменті» шынайы оқиға</strong>
+                <span>Командада қиын уақыт болды ма? Оны ашық айт — аудитория сенеді</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Q&A — «Клуб туралы сұрақтар»</strong>
+                <span>Story арқылы сұрақ жина, видеода жауап бер — аудитория тікелей қатысады</span>
+                <div class="format-badges"><span class="fbadge story">Story</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Маусым жиынтығы» — Progress видео</strong>
+                <span>Қыркүйектен желтоқсанға дейінгі өсім — трансформация клиптері</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ДЕКАБРЬ -->
+    <div class="month-card m12">
+      <div class="month-header">
+        <div class="month-num">12</div>
+        <div class="month-info">
+          <h2>ЖЕЛТОҚСАН — Жыл қорытындысы</h2>
+          <p>Нәтиже • Мерекелік контент • Жаңа жылға шақыру</p>
+        </div>
+        <span class="month-theme-badge">🎆 «Жыл сапары»</span>
+      </div>
+      <div class="month-body">
+        <div class="week-grid">
+          <div class="week-block">
+            <div class="week-label">1-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«2025 жылдың ең жақсы 10 сәті»</strong>
+                <span>Жыл бойы жиналған видеодан монтаж — мотивациялы, эмоционалды</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">2-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«Жылдың ойыншысы» жариялауы</strong>
+                <span>Клуб мүшесін марапаттау — жылы, аудитория дауыс береді</span>
+                <div class="format-badges"><span class="fbadge story">Story сауалнама</span><span class="fbadge post">Пост</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">3-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>Мерекелік жаттығу клипі</strong>
+                <span>Жаңа жылдық костюмда немесе декорацияда тренировка — fun & share-able</span>
+                <div class="format-badges"><span class="fbadge tiktok">TikTok</span><span class="fbadge reel">Reels</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="week-block">
+            <div class="week-label">4-апта</div>
+            <div class="post-item">
+              <span class="post-platform">🎬</span>
+              <div class="post-item-text">
+                <strong>«2026 бізде күт» — Жаңа жылдық шақыру</strong>
+                <span>«Жаңа жылда сенімен бірге болғымыз келеді» — тіркелуге шақыру + жаңа маусым анонсы</span>
+                <div class="format-badges"><span class="fbadge reel">Reels</span><span class="fbadge tiktok">TikTok</span><span class="fbadge story">Story</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RECURRING SERIES -->
+  <div class="section-title">ТҰРАҚТЫ <span>СЕРИЯ</span> ФОРМАТТАР</div>
+  <p class="section-desc">Бұл серия форматтары аудиторияны «жазылуға» итермелейді — «келесісін күтемін» эффектісі.</p>
+
+  <div class="series-grid">
+    <div class="series-card">
+      <h3><span class="series-num">01</span> «3 қателік» серия</h3>
+      <p>Техникалық қателіктерді тренер немесе тәжірибелі ойыншы түсіндіреді. Оқытушылық + эксперт имиджі. Аптасына 1 рет жарияла.</p>
+      <ul class="series-episodes">
+        <li>Серв ату қателіктері</li>
+        <li>Қабылдау техникасы</li>
+        <li>Шабуыл дайындығы</li>
+        <li>Блок жасау дағдысы</li>
+        <li>Позиция ұстау</li>
+        <li>Либеро рөлі</li>
+      </ul>
+    </div>
+    <div class="series-card">
+      <h3><span class="series-num">02</span> «Бір апта — бір ойыншы»</h3>
+      <p>Клуб мүшесін апта бойы таныстырасың: Instagram'да карусель, TikTok'та кішкентай влог. Адамдық байланыс үшін.</p>
+      <ul class="series-episodes">
+        <li>Оның клубқа қалай келгені</li>
+        <li>Волейболдан тыс өмірі</li>
+        <li>Ең сүйікті сәті</li>
+        <li>Жаңадан бастаушыларға кеңесі</li>
+      </ul>
+    </div>
+    <div class="series-card">
+      <h3><span class="series-num">03</span> «POV: Samal ойыншысысың»</h3>
+      <p>TikTok'тың «POV» форматы — «Первый день в клубе», «Турнирда жеңіп жатырсың», «Тренировка аяқталды» — вирусты потенциал.</p>
+      <ul class="series-episodes">
+        <li>POV: Алғашқы тренировкаң</li>
+        <li>POV: Командамен жеңіп жатырсың</li>
+        <li>POV: Тренер сені марапаттайды</li>
+        <li>POV: Серв атып үйрендің</li>
+      </ul>
+    </div>
+    <div class="series-card">
+      <h3><span class="series-num">04</span> «Before & After прогрес»</h3>
+      <p>Жаңадан бастаушының 2 апта, 1 ай, 3 ай кейінгі прогресі. Ата-аналарды да, жасөспірімдерді де баурайды. Ең конверсиялы формат.</p>
+      <ul class="series-episodes">
+        <li>2 апта — базалық техника</li>
+        <li>1 ай — тұрақты сервис</li>
+        <li>3 ай — ойынға кіру</li>
+        <li>Маусым соңы — толық трансформация</li>
+      </ul>
+    </div>
+    <div class="series-card">
+      <h3><span class="series-num">05</span> «Тренер айтады» экспертиза</h3>
+      <p>Тренер камераға қарап тікелей сөйлейді — кеңес, тактика, мотивация. Сенімділік пен эксперт позициясын нығайтады.</p>
+      <ul class="series-episodes">
+        <li>«Осыны бәрі жасай алады»</li>
+        <li>«Жасөспірімдерге ерекше кеңес»</li>
+        <li>«Волейбол ойнасаң не өзгереді?»</li>
+        <li>«Тренировкаға дайындалу»</li>
+      </ul>
+    </div>
+    <div class="series-card">
+      <h3><span class="series-num">06</span> «Сайыс» форматтар</h3>
+      <p>Командашылар арасындағы шағын жарыстар: жылдам серв, ең биік секіру, ең дұрыс қабылдау — ойынды тартымды етеді.</p>
+      <ul class="series-episodes">
+        <li>Жылдамдық сайысы</li>
+        <li>Дәлдік сайысы — серв</li>
+        <li>Командалық челлендж</li>
+        <li>Аудитория дауыс беретін жеңімпаз</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- HASHTAGS -->
+  <div class="hashtag-section">
+    <h3>ХЭШТЕГ СТРАТЕГИЯСЫ</h3>
+    <div class="hashtag-groups">
+      <div class="hashtag-group">
+        <h4>🏐 Клуб бренді</h4>
+        <div class="hashtag-list">
+          <span>#samalvolleyball</span>
+          <span>#samalvc</span>
+          <span>#самалволейбол</span>
+          <span>#команда_самал</span>
+        </div>
+      </div>
+      <div class="hashtag-group">
+        <h4>🇰🇿 Қазақстан</h4>
+        <div class="hashtag-list">
+          <span>#волейболқазақстан</span>
+          <span>#казахстанволейбол</span>
+          <span>#спортқз</span>
+          <span>#қазақспорт</span>
+        </div>
+      </div>
+      <div class="hashtag-group">
+        <h4>🎯 Рекрутинг</h4>
+        <div class="hashtag-list">
+          <span>#волейболүйірмесі</span>
+          <span>#волейболсекция</span>
+          <span>#жасөспірімспорт</span>
+          <span>#спортүйірмесі</span>
+        </div>
+      </div>
+      <div class="hashtag-group">
+        <h4>📈 Тренд</h4>
+        <div class="hashtag-list">
+          <span>#volleyball</span>
+          <span>#volleyballtraining</span>
+          <span>#sportslife</span>
+          <span>#volleyballtiktok</span>
+        </div>
+      </div>
+      <div class="hashtag-group">
+        <h4>🏙️ Локальды (қалаң)</h4>
+        <div class="hashtag-list">
+          <span>#атырауспорт</span>
+          <span>#Атырау (немесе өз қалаң)</span>
+          <span>#атырауволейбол</span>
+          <span>#атырауүйірме</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POSTING SCHEDULE -->
+  <div class="section-title">ЖАРИЯЛАУ <span>КЕСТЕСІ</span></div>
+  <p class="section-desc">Апта бойы тұрақты кесте — алгоритм сені «танып», кеңірек таратады.</p>
+  <table class="schedule-table">
+    <thead>
+      <tr>
+        <th>Күн</th>
+        <th>Платформа</th>
+        <th>Контент түрі</th>
+        <th>Мақсаты</th>
+        <th>Жариялау уақыты</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="day-badge">ДС</span></td>
+        <td>TikTok</td>
+        <td>Тренинг / дағды клипі</td>
+        <td>Оқыту + Reach</td>
+        <td>17:00 – 19:00</td>
+      </tr>
+      <tr>
+        <td><span class="day-badge">СЙ</span></td>
+        <td>Instagram Story</td>
+        <td>Сауалнама / Q&A / демалыс сурет</td>
+        <td>Engagement</td>
+        <td>12:00 – 14:00</td>
+      </tr>
+      <tr>
+        <td><span class="day-badge">СР</span></td>
+        <td>Instagram Reels + TikTok</td>
+        <td>Серия / тренд / POV формат</td>
+        <td>Reach + Follow</td>
+        <td>18:00 – 20:00</td>
+      </tr>
+      <tr>
+        <td><span class="day-badge">БС</span></td>
+        <td>Instagram Post</td>
+        <td>Ойыншы таныстыру / мотивация цитата</td>
+        <td>Бренд + Trust</td>
+        <td>14:00 – 16:00</td>
+      </tr>
+      <tr>
+        <td><span class="day-badge">ЖМ</span></td>
+        <td>TikTok + Reels</td>
+        <td>Highlight / сайыс / тренд музыка</td>
+        <td>Вирусты reach</td>
+        <td>19:00 – 21:00</td>
+      </tr>
+      <tr>
+        <td><span class="day-badge">СБ</span></td>
+        <td>Instagram Story / TikTok</td>
+        <td>Тренировка процесс, кулиса, влог</td>
+        <td>Authenticity</td>
+        <td>11:00 – 13:00</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PRODUCTION TIPS -->
+  <div class="section-title">ПРОДАКШН <span>КЕҢЕСТЕР</span></div>
+  <p class="section-desc">Техникалық сапа + шынайылық = аудитория сенімі.</p>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <span class="tip-icon">📱</span>
+      <h4>Тік бейне — 9:16</h4>
+      <p>Барлық бейнелерді тік форматта түсір (TikTok/Reels). Экранның 80%'ін бас-кеуде алсын. Ешқашан жатық клип жаримай.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🎵</span>
+      <h4>Трендті музыка</h4>
+      <p>TikTok'тың «Трендті дыбыстар» бөлімінен апталық трендті тап. Волейбол клипіне сол музыканы кестір — алгоритм push береді.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">✏️</span>
+      <h4>Алғашқы 2 секунд</h4>
+      <p>Прокрутканы тоқтататын hook міндетті: «Мынаны жасай аласың ба?» немесе эпикалық сәт — содан кейін мазмұн.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">💬</span>
+      <h4>Субтитр міндетті</h4>
+      <p>Видеолардың 80%'і дыбыссыз қаралады. Барлық сөзді субтитр қос — CapCut'та автоматты субтитр бар.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">📊</span>
+      <h4>Аналитика 7 күн сайын</h4>
+      <p>Қай видео ең көп reach алды? Сол форматты қайтала. Qай уақытта жарияласа жақсы — Insights-тан қара.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🤝</span>
+      <h4>Комментке жауап бер</h4>
+      <p>Алғашқы 60 минутта барлық комментке жауап бер — алгоритм мұны «актив контент» деп бағалайды.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🎯</span>
+      <h4>CTA — әрбір посттa</h4>
+      <p>«Жазыл», «Достарыңмен бөліс», «Пікір жаз», «Тіркелу сілтемесі биода» — бір нақты шақыру болуы керек.</p>
+    </div>
+    <div class="tip-card">
+      <span class="tip-icon">🔄</span>
+      <h4>Кросспостинг</h4>
+      <p>TikTok'қа жүктегеннен кейін сол бейнені watermark-сыз Instagram Reels'ке де жүкте (CapCut арқылы watermark алып тастауға болады).</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <strong>SAMAL VOLLEYBALL CLUB</strong> — Контент Жоспар 2025 | Маусым – Желтоқсан<br>
+  Instagram: @samal_volleyball_club &nbsp;·&nbsp; TikTok: @samal_volleyball_club
+</footer>
+
+</body>
+</html>
